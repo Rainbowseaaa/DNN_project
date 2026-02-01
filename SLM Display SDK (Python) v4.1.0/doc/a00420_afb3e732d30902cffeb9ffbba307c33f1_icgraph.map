@@ -1,0 +1,4 @@
+<map id="python.hedslib.holoeye_slmdisplaysdk_library.heds_slmwindow_slmsetup_count" name="python.hedslib.holoeye_slmdisplaysdk_library.heds_slmwindow_slmsetup_count">
+<area shape="rect" id="node1" title="Returns the number of all geometry definitions already added." alt="" coords="245,5,437,65"/>
+<area shape="rect" id="node2" href="$a00420.html#ac8d68f66f10da583f5f2cc642966af57" title="Applies the SLM setup created by calls of heds_slmwindow_slmsetup_add_screen()." alt="" coords="5,5,197,65"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="python.hedslib.holoeye_slmdisplaysdk_library.heds_slmwindow_get_image_data" name="python.hedslib.holoeye_slmdisplaysdk_library.heds_slmwindow_get_image_data">
+<area shape="rect" id="node1" title="Writes the currently retrieved preview image data in RGB format captured from the screen into given i..." alt="" coords="5,48,198,108"/>
+<area shape="rect" id="node2" href="$a00420.html#a4b21cba47ab07915ee32f085a47e3b8a" title="Returns the required data width in pixel of the preview image returned by heds_slmwindow_get_image_da..." alt="" coords="246,5,448,65"/>
+<area shape="rect" id="node3" href="$a00420.html#ae7176561f61bfadb6168ffc07ea8207d" title="Returns the required data width in pixel of the preview image returned by heds_slmwindow_get_image_da..." alt="" coords="248,89,446,149"/>
+</map>

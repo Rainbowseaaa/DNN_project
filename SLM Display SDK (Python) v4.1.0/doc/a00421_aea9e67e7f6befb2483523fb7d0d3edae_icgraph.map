@@ -1,0 +1,5 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slm.SLM.pixelsize_um" name="HEDS.holoeye_slmdisplaysdk_slm.SLM.pixelsize_um">
+<area shape="rect" id="node1" title="Provides the pixel size/pitch relevant for diffraction patterns of the SLM." alt="" coords="252,40,450,84"/>
+<area shape="rect" id="node2" href="$a00421.html#afd9fd47237248a86ab6bfb877ca9345b" title="Provides the height of the SLM in milli meter." alt="" coords="5,5,204,49"/>
+<area shape="rect" id="node3" href="$a00421.html#a5a1eb9d03077cf62bc8787c6c7551796" title="Provides the width of the SLM in millimeter." alt="" coords="5,73,204,117"/>
+</map>

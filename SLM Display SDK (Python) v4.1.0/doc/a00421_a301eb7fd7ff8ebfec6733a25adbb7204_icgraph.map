@@ -1,0 +1,7 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupApply" name="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupApply">
+<area shape="rect" id="node1" title="Applies all added SLM setup to the SLMWindow." alt="" coords="622,81,883,125"/>
+<area shape="rect" id="node2" href="$a00421.html#a799f38f5a379b872052633eca83cfff0" title="Adding a SLM to the SLWindow." alt="" coords="333,5,554,49"/>
+<area shape="rect" id="node4" href="$a00421.html#a89bf0f7de5d99097ac519fc58999f6ba" title="Clears all the current setups and applies a SLM or multiple SLMs to the SLMWindow." alt="" coords="313,73,574,133"/>
+<area shape="rect" id="node5" href="$a00421.html#ab82944a2bc97f2d43b9f63d64c855866" title="Applies a setup os SLMs into the SLMWindow with a array layout." alt="" coords="313,157,574,217"/>
+<area shape="rect" id="node3" href="$a00421.html#ae837185e415682678650dae664deedbb" title="Adding a SLM to the SLWindow." alt="" coords="5,5,265,49"/>
+</map>

@@ -1,0 +1,4 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slm.SLM.setWavelength" name="HEDS.holoeye_slmdisplaysdk_slm.SLM.setWavelength">
+<area shape="rect" id="node1" title="Set the SLM into phase modulation and apply a monochrome wavelength to this SLM screen area." alt="" coords="252,5,450,49"/>
+<area shape="rect" id="node2" href="$a00421.html#ad265e1e1888bf30fe856388a273a2e78" title="Set the SLM into color field sequential phase modulation and apply a set of three wavelengths for the..." alt="" coords="5,5,204,49"/>
+</map>

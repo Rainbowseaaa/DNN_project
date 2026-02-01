@@ -1,0 +1,4 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.setWavelengthCFS" name="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.setWavelengthCFS">
+<area shape="rect" id="node1" title="Set all SLMs within this SLMWindow into color field sequential phase modulation and apply a set of th..." alt="" coords="5,13,292,57"/>
+<area shape="rect" id="node2" href="$a00421.html#a8333af3023f15fdab1587f1ab333b3e0" title="Use this function to actually apply changes made with direct_apply=false on multiple SLMs within this..." alt="" coords="340,5,601,65"/>
+</map>

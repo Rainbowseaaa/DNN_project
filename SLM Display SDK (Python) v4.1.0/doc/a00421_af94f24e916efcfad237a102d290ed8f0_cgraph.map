@@ -1,0 +1,5 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupAdd" name="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupAdd">
+<area shape="rect" id="node1" title="Adding a SLM setup in a given geometry to the SLMWindow." alt="" coords="5,40,257,84"/>
+<area shape="rect" id="node2" href="$a01351.html#a0b52e78b082d3fbfb0b70d3fd0c13691" title="Check if the SLM preview window is open." alt="" coords="313,5,511,49"/>
+<area shape="rect" id="node3" href="$a00421.html#a27d975b67a6b7cfae58166edaeb9f48a" title="Checks if the given SLM window is already open." alt="" coords="305,73,519,117"/>
+</map>

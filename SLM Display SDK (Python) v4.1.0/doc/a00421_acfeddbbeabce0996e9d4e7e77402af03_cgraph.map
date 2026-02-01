@@ -1,0 +1,4 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slm.SLM.frametime_ms" name="HEDS.holoeye_slmdisplaysdk_slm.SLM.frametime_ms">
+<area shape="rect" id="node1" title="Provides the inverse refresh rate of the SLM screen in milliseconds." alt="" coords="5,5,204,49"/>
+<area shape="rect" id="node2" href="$a00421.html#a2fd1cce618c4729aa6bf5c2c42669a43" title="Provides the refresh rate of the SLM screen in Hertz (1/s)." alt="" coords="252,5,450,49"/>
+</map>

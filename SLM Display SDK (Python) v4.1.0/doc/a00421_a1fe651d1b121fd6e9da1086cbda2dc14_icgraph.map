@@ -1,0 +1,4 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupClear" name="HEDS.holoeye_slmdisplaysdk_slmwindow.SLMWindow.slmSetupClear">
+<area shape="rect" id="node1" title="Clears all the current setups in the SLMWindow." alt="" coords="315,13,574,57"/>
+<area shape="rect" id="node2" href="$a00421.html#ab82944a2bc97f2d43b9f63d64c855866" title="Applies a setup os SLMs into the SLMWindow with a array layout." alt="" coords="5,5,267,65"/>
+</map>

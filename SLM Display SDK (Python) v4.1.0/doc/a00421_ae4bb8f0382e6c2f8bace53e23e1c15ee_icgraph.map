@@ -1,0 +1,6 @@
+<map id="HEDS.holoeye_slmdisplaysdk_slm.SLM.width_px" name="HEDS.holoeye_slmdisplaysdk_slm.SLM.width_px">
+<area shape="rect" id="node1" title="Provides the width of the SLM in number of pixels." alt="" coords="315,97,513,141"/>
+<area shape="rect" id="node2" href="$a00421.html#a89bf0f7de5d99097ac519fc58999f6ba" title="Clears all the current setups and applies a SLM or multiple SLMs to the SLMWindow." alt="" coords="5,5,267,65"/>
+<area shape="rect" id="node3" href="$a00421.html#ab82944a2bc97f2d43b9f63d64c855866" title="Applies a setup os SLMs into the SLMWindow with a array layout." alt="" coords="5,89,267,149"/>
+<area shape="rect" id="node4" href="$a00421.html#a5a1eb9d03077cf62bc8787c6c7551796" title="Provides the width of the SLM in millimeter." alt="" coords="37,173,235,217"/>
+</map>
